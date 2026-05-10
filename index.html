@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio personal desarrollado con HTML, CSS y JavaScript." />
+  <title>Mi Portfolio | Desarrollador Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="#inicio">MiPortfolio</a>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero section">
+      <div class="container hero-grid">
+        <div>
+          <p class="tag">Portfolio para GitHub</p>
+          <h1>Hola, soy <span>Tu Nombre</span> y estoy aprendiendo desarrollo web.</h1>
+          <p class="hero-text">
+            Este proyecto muestra mis habilidades, proyectos y forma de trabajar. Está creado con HTML, CSS y JavaScript puro.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn secondary" href="#contacto">Contactar</a>
+          </div>
+        </div>
+        <div class="profile-card">
+          <div class="avatar">👨‍💻</div>
+          <h2>Desarrollador Junior</h2>
+          <p>Frontend · HTML · CSS · JavaScript</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section">
+      <div class="container two-columns">
+        <div>
+          <p class="section-label">Sobre mí</p>
+          <h2>Me gusta construir soluciones simples y útiles.</h2>
+        </div>
+        <p>
+          Soy una persona curiosa, constante y con ganas de mejorar. Este portfolio es mi primer proyecto para GitHub y está pensado para demostrar organización, diseño responsive y buenas prácticas básicas.
+        </p>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section muted">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Proyectos</p>
+          <h2>Ideas que puedes enseñar en GitHub</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <span class="project-icon">✅</span>
+            <h3>Lista de tareas</h3>
+            <p>Aplicación sencilla para crear, completar y eliminar tareas usando JavaScript.</p>
+            <a href="#" aria-label="Ver proyecto Lista de tareas">Ver proyecto →</a>
+          </article>
+          <article class="project-card">
+            <span class="project-icon">🌦️</span>
+            <h3>App del clima</h3>
+            <p>Interfaz para consultar el clima de una ciudad. Ideal para practicar APIs.</p>
+            <a href="#" aria-label="Ver proyecto App del clima">Ver proyecto →</a>
+          </article>
+          <article class="project-card">
+            <span class="project-icon">💰</span>
+            <h3>Calculadora de gastos</h3>
+            <p>Herramienta para registrar ingresos y gastos con un resumen visual.</p>
+            <a href="#" aria-label="Ver proyecto Calculadora de gastos">Ver proyecto →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Habilidades</p>
+          <h2>Tecnologías utilizadas</h2>
+        </div>
+        <div class="skills">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>Responsive Design</span>
+          <span>Git</span>
+          <span>GitHub Pages</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section muted">
+      <div class="container contact-card">
+        <div>
+          <p class="section-label">Contacto</p>
+          <h2>¿Hablamos?</h2>
+          <p>Cambia estos datos por los tuyos antes de publicar el proyecto.</p>
+        </div>
+        <form class="contact-form">
+          <input type="text" placeholder="Tu nombre" required>
+          <input type="email" placeholder="Tu email" required>
+          <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+          <button class="btn primary" type="submit">Enviar mensaje</button>
+          <p class="form-message" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Tu Nombre. Hecho con HTML, CSS y JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
